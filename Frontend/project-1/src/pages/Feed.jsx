@@ -3,13 +3,7 @@ import axios from 'axios'
 
 const Feed = () => {
 
-    const [posts, setPosts] = useState([
-        {
-            _id: '1',
-            image: 'https://ik.imagekit.io/j9a6m7e6cd/image_CACiqsugE.jpg',
-            caption: 'Zoro the greatest swordsman'
-        }
-    ])
+    const [posts, setPosts] = useState([])
 
     useEffect(() => {
 
